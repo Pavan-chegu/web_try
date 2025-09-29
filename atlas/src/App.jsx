@@ -5,7 +5,6 @@ import { About } from "./pages/About";
 import { Contact } from "./pages/Contact";
 import { Country } from "./pages/Country";
 import { ErrorPage } from "./pages/ErrorPage";
-
 import { AppLayout } from "./Components/Layout/AppLayout";
 
 
@@ -43,3 +42,6 @@ const App = () => {
 };
 
 export default App;
+
+
+
